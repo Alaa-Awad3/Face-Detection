@@ -4,7 +4,7 @@ import face_recognition
 
 # Get the video using a camera
 
-video_capture = cv2.VideoCapture('A:\\A\\Movies\\Hagrid - Twitter Search _ Twitter.mp4') # 0 for default cam
+video_capture = cv2.VideoCapture('Path') # 0 for default cam
 def make_480():
     video_capture.set(3,640)
     video_capture.set(4,480)
@@ -47,4 +47,5 @@ while True:
 
 # Release handle to the webcam
 video_capture.release()
+
 cv2.destroyAllWindows()
